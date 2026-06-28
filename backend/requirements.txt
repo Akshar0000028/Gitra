@@ -1,0 +1,35 @@
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.0
+psycopg2-binary==2.9.10
+
+# LangGraph & LLM (NVIDIA API Catalog)
+langgraph>=0.2.60,<1.0.0
+langchain>=0.3.14,<1.0.0
+langchain-nvidia-ai-endpoints>=0.3.15,<1.0.0
+langchain-core>=0.3.29,<1.0.0
+
+# GitHub
+PyGithub==2.5.0
+httpx==0.28.1
+
+# Validation & config
+pydantic==2.10.4
+pydantic-settings==2.7.0
+python-dotenv==1.0.1
+
+# Background tasks
+celery[redis]==5.4.0
+redis==5.2.1
+
+# Utilities
+structlog==24.4.0
+tenacity==9.0.0
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
